@@ -9,7 +9,7 @@ export const fetchAirports = async (value: string): Promise<Array<typeof BaseAir
 	}
 	console.log("Requesting")
 	console.log("Test")
-	const endpoint = "https://n8n.valxya.com/webhook/862cf560-f49c-4148-9f52-b8e84cd4ebdf";
+	const endpoint = "https://example.com";
 	console.log("Help")
 
 	const response = await fetch(endpoint, {
@@ -37,7 +37,7 @@ export const fetchFlights = async (
 	startDate: string,
 	endDate: string
 ) => {
-	const endpoint = "https://n8n.valxya.com/webhook/85378649-be74-4b76-a041-4c79990ae278?valor=2";
+	const endpoint = "https://example.com";
 
 	console.log("Fetching flights...")
 	const response = await fetch(endpoint, {
@@ -80,7 +80,7 @@ export const fetchHotels = async (
 	minPrice: string,
 	maxPrice: string
 ) => {
-	const endpoint = "https://n8n.valxya.com/webhook/6ec794a6-ae30-452b-b571-882a7a8143a8";
+	const endpoint = "https://example.com";
 
 	const response = await fetch(endpoint, {
 		method: "POST",
@@ -115,7 +115,7 @@ export const fetchResult = async (
 	flight: typeof Flight,
 	hotel: typeof Hotel
 ) => {
-	const endpoint = "https://n8n.valxya.com/webhook/5dc381d5-14b5-4337-b639-a35c62d8c8a2";
+	const endpoint = "https://n8n.valxya.com/webhook/6ec794a6-ae30-452b-b571-882a7a8143a8";
 
 	const response = await fetch(endpoint, {
 		method: "POST",
