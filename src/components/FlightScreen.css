@@ -1,0 +1,81 @@
+.title-container {
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+	padding-bottom: 8px;
+}
+
+.box {
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+}
+
+.title {
+  color: white;
+  text-align: center;
+  margin-bottom: 10px;
+  font-family: "Times New Roman";
+  font-weight: 100;
+  font-size: 3em;
+  line-height: 1em;
+  width: 300px;
+}
+
+.flight-form {
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+	/* border: 1px solid #ff0000; */
+	max-width: min(90vw, 1200px);
+	flex-wrap: wrap;
+	gap: 2em 0;
+	height: fit-content;
+	width: 1200px;
+	gap: 20px;
+}
+
+.submit-container {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	margin-top: 30px;
+	/* border: 1px solid #0000ff; */
+}
+
+.submit-button {
+	background-color: inherit;
+	border: 2px solid #fffbfb;
+	border-radius: 8px;
+	padding: 0 20px;
+	margin-bottom: -12px;
+}
+
+.submit-button:hover {
+	background-color: #5c5c5c;
+}
+
+.submit-button:active {
+	background-color: #737373;
+}
+
+.text {
+	font-family: "Times New Roman";
+	font-weight: 100;
+	font-size: 1.2em;
+}
+
+.error-text {
+	font-family: "Times New Roman";
+	font-weight: 100;
+	font-size: 0.9em;
+	color: #ff0000;
+}
+
+.hidden {
+	color: #434343;
+}

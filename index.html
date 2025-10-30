@@ -3,11 +3,28 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+	<link href="globals.css" data-trunk rel="css" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Tauri + React + Typescript</title>
   </head>
 
   <body>
+	<svg width="0" height="0" style="position: absolute;">
+		<defs>
+			<clipPath id="inputClipPath" clipPathUnits="objectBoundingBox">
+				<path id="shapePath" d="M 8,0 
+						 L 265.527,0 
+						 C 269.946,0 273.527,3.582 273.527,8 
+						 C 265.672,11.148 260.099,18.770 260.099,27.695 
+						 C 260.099,36.620 265.672,44.242 273.527,47.390 
+						 C 273.527,51.809 269.945,55.391 265.527,55.391 
+						 L 8,55.391 
+						 C 3.582,55.391 0,51.809 0,47.391 
+						 L 0,8 
+						 C 0,3.582 3.582,0 8,0 Z"/>
+			</clipPath>
+		</defs>
+	</svg>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

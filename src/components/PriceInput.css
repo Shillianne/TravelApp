@@ -1,0 +1,56 @@
+.min-price-field {
+	display: flex;
+	flex-direction: row;
+	justify-content: start;
+	align-items: center;
+	border: 2px solid #fffbfb;
+	border-radius: 10px 0 0 10px;
+	height: 52px;
+	width: 110px;
+}
+
+.max-price-field {
+	display: flex;
+	flex-direction: row;
+	justify-content: start;
+	align-items: center;
+	border: 2px solid #fffbfb;
+	border-radius: 0 10px 10px 0;
+	height: 52px;
+	width: 110px;
+	/* margin-left: 20px; */
+}
+
+p {
+	font-family: "Times New Roman";
+	font-weight: 100;
+	font-size: 1.1em;
+}
+
+.price-input {
+	border: none;
+	background-color: inherit;
+	/* border: 1px solid #ff0000; */
+	width: 45px;
+	margin-left: 6px;
+	margin-right: 5px;
+	text-align: right;
+	font-family: "Times New Roman";
+	font-weight: 100;
+	font-size: 1em;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+.spacing {
+	margin-left: 4px;
+}

@@ -1,0 +1,31 @@
+.recommend-panel {
+	position: absolute;
+	/* top: 340px; */
+	/* left: 50%; */
+	/* border: 1px solid #ff0000; */
+	border-radius: 8px;
+	width: 320px;
+	max-height: 300px;
+	/* margin-left: -330px; */
+	background-color: #383838;
+	overflow: auto;
+	z-index: 1;
+}
+
+.recommend-panel-hidden {
+	position: absolute;
+	width: 0;
+	height: 0;
+}
+
+.left {
+	top: 340px;
+	left: 50%;
+	margin-left: -330px;
+}
+
+.right {
+	top: 340px;
+	/* right: 50%; */
+	margin-left: 10px;
+}
